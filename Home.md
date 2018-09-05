@@ -1,5 +1,5 @@
-* MVP List
-* Database Schema
-* Sample State
-* Frontend Routes and Components
-* Backend Routes
+* [MVP List](https://github.com/michellepanzironi/like-a-genius-fullstack/wiki/MVP-List)
+* [Database Schema](https://github.com/michellepanzironi/like-a-genius-fullstack/wiki/Database-Schema)
+* [Sample State](https://github.com/michellepanzironi/like-a-genius-fullstack/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/michellepanzironi/like-a-genius-fullstack/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/michellepanzironi/like-a-genius-fullstack/wiki/Backend-Routes)
