@@ -52,6 +52,7 @@
     </tr>
   </tbody>
 </table>
+
 * index on :username, unique: true
 * index on :email, unique: true
 
@@ -88,6 +89,8 @@
     </tr>
   </tbody>
 </table>
+
+* index on `name`
 
 # `Songs`
 <table>
@@ -147,6 +150,7 @@
     </tr>
   </tbody>
 </table>
+
 * `artist_id` references `artists`
 * `tag_id_1` references `tags`
 * `tag_id_2` references `tags`
@@ -202,6 +206,7 @@
     </tr>
   </tbody>
 </table>
+
 * `author_id` references `artists`
 * `song_id` references `songs`
 * index on `title`
@@ -248,6 +253,7 @@
     </tr>
   </tbody>
 </table>
+
 * `author_id` references `users`
 * `song_id` references `songs`
 
@@ -295,6 +301,7 @@
     </tr>
   </tbody>
 </table>
+
 * `comment_id` references `comments`
 * `annotation_id` references `annotations`
 
@@ -332,6 +339,7 @@
     </tr>
   </tbody>
 </table>
+
 * index on `genre`
 
 # `Bonus: Search`
