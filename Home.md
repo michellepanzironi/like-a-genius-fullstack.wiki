@@ -1,5 +1,5 @@
-MVP List
-Database Schema
-Sample State
-Frontend Routes and Components
-Backend Routes
+* MVP List
+* Database Schema
+* Sample State
+* Frontend Routes and Components
+* Backend Routes
