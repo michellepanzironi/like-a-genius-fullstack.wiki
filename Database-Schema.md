@@ -119,7 +119,7 @@
       <td>not null, foreign key</td>
     </tr>
     <tr>
-      <td>body</td>
+      <td>lyrics</td>
       <td>string</td>
       <td>not null</td>
     </tr>
