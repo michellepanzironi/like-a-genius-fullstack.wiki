@@ -1,4 +1,4 @@
-`{
+{
   entities: {
     songs: {
       1: {
@@ -55,4 +55,4 @@
     annotateForm: ["Annotation body cannot be blank"],
   },
   session: { currentUserId: 25 }
-}`
+}
