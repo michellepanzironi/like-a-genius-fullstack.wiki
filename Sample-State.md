@@ -1,58 +1,59 @@
-{
-  entities: {
-    songs: {
-      1: {
-        id: 1,
-        title: "The Sweater Song",
-        artist_id: 11
+
+    {
+      entities: {
+        songs: {
+          1: {
+            id: 1,
+            title: "The Sweater Song",
+            artist_id: 11
+          },
+          2: {
+            id: 2,
+            title: "Emotion",
+            artist_id: 8
+          },
+          3: {
+            id: 3,    
+            title: "Uptown Funk",
+            artist_id: 2
+          }
+        },
+        artists: {
+          11: {
+            id: 11,
+            name: "Weezer",
+          },
+          8: {
+            id: 8,
+            username: "Mariah Carey",
+          },
+          2: {
+            id: 2,
+            name: "Bruno Mars",
+          }
+        users: {
+          12: {
+            id: 12,
+            username: "trixie_mattel",
+            authoredAnnotationIds: [2],
+            likedCommentIds: [1, 3],
+            imgUrl: "https://pre00.deviantart.net/fd5c/th/pre/i/2018/062/4/6/trixie_mattel_iq_kitty_girl_rpdr_all_stars_3_by_sebaseroam-dc4ulyv.jpg"
+          },
+          25: {
+            id: 25,
+            username: "katya_zamolodchikova",
+            authoredAnnotationIds: [4],
+            likedCommentIds: [2, 7],
+            imgUrl: "https://pbs.twimg.com/profile_images/1002621040512544768/HAJXfZtJ_400x400.jpg"
+          }
+        }
       },
-      2: {
-        id: 2,
-        title: "Emotion",
-        artist_id: 8
+      ui: {
+        loading: true/false
       },
-      3: {
-        id: 3,
-        title: "Uptown Funk",
-        artist_id: 2
-      }
-    },
-    artists: {
-      11: {
-        id: 11,
-        name: "Weezer",
+      errors: {
+        login: ["Incorrect username or password"],
+        annotateForm: ["Annotation body cannot be blank"],
       },
-      8: {
-        id: 8,
-        username: "Mariah Carey",
-      },
-      2: {
-        id: 2,
-        name: "Bruno Mars",
-      }
-    users: {
-      12: {
-        id: 12,
-        username: "trixie_mattel",
-        authoredAnnotationIds: [2],
-        likedCommentIds: [1, 3],
-        imgUrl: "https://pre00.deviantart.net/fd5c/th/pre/i/2018/062/4/6/trixie_mattel_iq_kitty_girl_rpdr_all_stars_3_by_sebaseroam-dc4ulyv.jpg"
-      },
-      25: {
-        id: 25,
-        username: "katya_zamolodchikova",
-        authoredAnnotationIds: [4],
-        likedCommentIds: [2, 7],
-        imgUrl: "https://pbs.twimg.com/profile_images/1002621040512544768/HAJXfZtJ_400x400.jpg"
-      }
+      session: { currentUserId: 25 }
     }
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username or password"],
-    annotateForm: ["Annotation body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
-}
