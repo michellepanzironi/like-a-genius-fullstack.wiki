@@ -19,5 +19,5 @@ Components:
 * lyricForm
 * commentForm
 * annotationForm
-upvoteButton
-tagsHolder
+* upvoteButton
+* tagsHolder
