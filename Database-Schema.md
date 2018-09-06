@@ -56,7 +56,7 @@
 * index on :username, unique: true
 * index on :email, unique: true
 
-# `Artist`
+# `Artists`
 <table>
   <thead>
     <tr>
