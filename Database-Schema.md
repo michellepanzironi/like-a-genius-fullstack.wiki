@@ -124,21 +124,6 @@
       <td>not null</td>
     </tr>
     <tr>
-      <td>tag_id_1</td>
-      <td>integer</td>
-      <td>foreign key</td>
-    </tr>
-    <tr>
-      <td>tag_id_2</td>
-      <td>integer</td>
-      <td>foreign key</td>
-    </tr>
-    <tr>
-      <td>tag_id_3</td>
-      <td>integer</td>
-      <td>foreign key</td>
-    </tr>
-    <tr>
       <td>created_at</td>
       <td>datetime</td>
       <td>not null</td>
@@ -152,9 +137,6 @@
 </table>
 
 * `artist_id` references `artists`
-* `tag_id_1` references `tags`
-* `tag_id_2` references `tags`
-* `tag_id_3` references `tags`
 * index on `artist_id`
 * index on `title`
 
@@ -321,6 +303,11 @@
       <td>id</td>
       <td>integer</td>
       <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>song_id</td>
+      <td>integer</td>
+      <td>not null, foreign key</td>
     </tr>
     <tr>
       <td>genre</td>
