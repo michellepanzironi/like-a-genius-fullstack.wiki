@@ -5,17 +5,23 @@
           1: {
             id: 1,
             title: "The Sweater Song",
-            artist_id: 11
+            artist_id: 11,
+            song_annotations: [1, 3, 5],
+            song_comments: [1, 3, 5],
           },
           2: {
             id: 2,
             title: "Emotion",
-            artist_id: 8
+            artist_id: 8,
+            song_annotations: [2, 4, 7],
+            song_comments: [2, 4, 7]
           },
           3: {
             id: 3,    
             title: "Uptown Funk",
-            artist_id: 2
+            artist_id: 2,
+            song_annotations: [8, 9, 10],
+            song_comments: [8, 9, 10]
           }
         },
         artists: {
