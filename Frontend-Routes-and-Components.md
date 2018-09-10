@@ -2,7 +2,9 @@
 * `/login`
 * `/signup`
 
-User Profile: `/users/:userId`
+User Profile: 
+* `/users/:userId`
+* `/user/:id`
  
 * `/song/new`
 * `/song/:trackId`
