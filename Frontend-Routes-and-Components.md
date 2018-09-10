@@ -7,11 +7,11 @@ User Profile:
 * `/user/:id`
  
 * `/song/new`
-* `/song/:trackId`
-* `/song/:trackId/edit`
-* `/song/:trackId/comment/new`
-* `/song/:trackId/annotation/new`
-* `/song/:trackId/annotation/edit`
+* `/song/:songId`
+* `/song/:songId/edit`
+* `/song/:songId/comment/new`
+* `/song/:songId/annotation/new`
+* `/song/:songId/annotation/edit`
 
 * New artist: `/artists/new`
 * Artist page:`/artists/:artistId`
