@@ -6,6 +6,7 @@
             id: 1,
             title: "The Sweater Song",
             artist_id: 11,
+            album_id: 1,
             song_annotations: [1, 3, 5],
             song_comments: [1, 3, 5],
           },
@@ -13,6 +14,7 @@
             id: 2,
             title: "Emotion",
             artist_id: 8,
+            album_id: 2,
             song_annotations: [2, 4, 7],
             song_comments: [2, 4, 7]
           },
@@ -20,6 +22,7 @@
             id: 3,    
             title: "Uptown Funk",
             artist_id: 2,
+            album_id: 3,
             song_annotations: [8, 9, 10],
             song_comments: [8, 9, 10]
           }
