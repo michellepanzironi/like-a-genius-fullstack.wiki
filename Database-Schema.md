@@ -92,6 +92,49 @@
 
 * index on `name`
 
+# `Albums`
+<table>
+  <thead>
+    <tr>
+      <th>column name</th>
+      <th>data type</th>
+      <th>details</th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>integer</td>
+      <td>not null, primary key</td>
+    </tr>
+    <tr>
+      <td>title</td>
+      <td>string</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>artist_id</td>
+      <td>integer</td>
+      <td>not null, foreign key</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>datetime</td>
+      <td>not null</td>
+    </tr>
+  </tbody>
+</table>
+
+* `artist_id` references `artists`
+* index on `artist_id`
+* index on `title`
+
 # `Songs`
 <table>
   <thead>
@@ -119,6 +162,11 @@
       <td>not null, foreign key</td>
     </tr>
     <tr>
+      <td>album_id</td>
+      <td>integer</td>
+      <td>not null, foreign key</td>
+    </tr>
+    <tr>
       <td>lyrics</td>
       <td>string</td>
       <td>not null</td>
@@ -137,6 +185,7 @@
 </table>
 
 * `artist_id` references `artists`
+* `album_id` references `albums`
 * index on `artist_id`
 * index on `title`
 
