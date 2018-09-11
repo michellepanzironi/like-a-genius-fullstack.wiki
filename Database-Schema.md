@@ -187,6 +187,7 @@
 * `artist_id` references `artists`
 * `album_id` references `albums`
 * index on `artist_id`
+* index on `album_id`
 * index on `title`
 
 # `Annotations`
